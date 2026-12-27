@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Weihao Chen · Financial Mathematics @ SUSTech</title>
+
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Weihao Chen — Financial Mathematics at SUSTech (Class of 2027). Quantitative research, LLMs, and alternative-data alpha.">
+  <meta name="keywords" content="Weihao Chen, quant, quantitative research, financial mathematics, SUSTech, LLM, factor investing">
+
+  <!-- Social preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Weihao Chen">
+  <meta property="og:description" content="Financial Mathematics @ SUSTech (Class of 2027) — quantitative research, LLMs, alternative data.">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <!-- Apply the saved theme before first paint to avoid a light/dark flash -->
+  <script>
+    (function() {
+      var saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (e) {}
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+
+<body class="site">
+
+  <!-- Top Navigation Bar -->
+  <nav class="top-nav">
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="#">Weihao Chen</a>
+      </div>
+      <div class="nav-right">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#honors">Honors</a>
+        <a class="nav-link" href="assets/cv/Weihao_Chen_CV.pdf" target="_blank" rel="noopener">CV</a>
+        <button id="themeToggle" class="theme-toggle" title="Toggle theme" aria-label="Toggle theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Centered profile header -->
+  <header class="hero">
+    <div class="hero-inner">
+      <img class="hero-avatar" src="assets/img/avatar.jpg" alt="Weihao Chen" width="150" height="150">
+
+      <h1 class="hero-name">Weihao Chen</h1>
+
+      <p class="hero-tagline">
+        <span>Financial Mathematics @ SUSTech · Class of 2027</span>
+        <span>Quantitative research · alternative data · AI</span>
+      </p>
+
+      <div class="hero-contact">
+        <a href="mailto:12310237@mail.sustech.edu.cn">12310237 [at] mail.sustech.edu.cn</a>
+      </div>
+
+      <div class="social-icons">
+        <a href="mailto:12310237@mail.sustech.edu.cn" title="Email" aria-label="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+        <a href="https://github.com/ivvvvvvvvvy111" title="GitHub" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="assets/cv/Weihao_Chen_CV.pdf" title="CV (PDF)" aria-label="CV" target="_blank" rel="noopener">
+          <i class="fa-solid fa-file-lines"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrapper">
+
+    <!-- About Me -->
+    <div class="section" id="about">
+      <h2 class="section-title">About Me</h2>
+      <div class="section-body">
+        <p>I'm a final-year undergraduate in <strong>Financial Mathematics</strong> at the Southern University of Science and Technology (SUSTech) in Shenzhen. I work at the meeting point of quantitative research and large language models — turning unstructured information such as policy news, investor posts and market state into signals a model can trade.</p>
+
+        <p class="opportunity-note"><strong>Currently:</strong> applying to graduate programs in financial engineering and financial mathematics for Fall 2027. Always happy to talk about quant research and LLM + finance — reach me at <a href="mailto:12310237@mail.sustech.edu.cn">email</a>.</p>
+
+        <div class="edu-card">
+          <span class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+          <div class="edu-text">
+            <p class="edu-school">Southern University of Science and Technology (SUSTech)</p>
+            <p class="edu-detail">Bachelor's in Financial Mathematics · 2023 – 2027 (expected) · GPA 3.79 / 4.0</p>
+          </div>
+        </div>
+
+        <div class="cv-row">
+          <a class="btn-cv" href="assets/cv/Weihao_Chen_CV.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-arrow-down"></i> Download my CV</a>
+          <span class="cv-updated">PDF · updated Nov 2026</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Experience: zigzag timeline -->
+    <div class="section" id="experience">
+      <h2 class="section-title">Experience</h2>
+      <div class="section-body">
+        <div class="timeline" id="expList">
+
+          <div class="tl-item left">
+            <div class="tl-head">
+              <img class="tl-logo" src="assets/img/logos/ntu.png" alt="NTU">
+              <span class="tl-date">Sep 2026 – Nov 2026</span>
+            </div>
+            <p class="tl-title">Research Assistant @ <a href="https://www.ntu.edu.sg/">Nanyang Technological University</a></p>
+            <p class="tl-desc">Multi-agent games: whether language-guided agents can learn Nash / no-regret equilibria, how collusion among agents shapes the equilibrium and how its detection shifts it, and what price phenomena such simulated financial markets reproduce.<br>Supervisor: Dr. Patrick Pun</p>
+          </div>
+
+          <div class="tl-item right">
+            <div class="tl-head">
+              <img class="tl-logo" src="assets/img/logos/fuguo.png" alt="Fullgoal Fund">
+              <span class="tl-date">Jun 2026 – Sep 2026</span>
+            </div>
+            <p class="tl-title">Quantitative Research Intern @ Fullgoal Fund</p>
+            <p class="tl-desc">Built a scaled LLM pipeline that turns Chinese policy news into atomic policy measures and daily A-share text factors across market, style and industry tracks. <a href="https://github.com/ivvvvvvvvvy111/macro-policy-text-mining-with-ai">Open-source rebuild →</a></p>
+          </div>
+
+          <div class="tl-item left">
+            <div class="tl-head">
+              <img class="tl-logo" src="assets/img/logos/pace.png" alt="PACE">
+              <span class="tl-date">Jan 2026 – May 2026</span>
+            </div>
+            <p class="tl-title">Quantitative Research Intern @ PACE</p>
+            <p class="tl-desc">Built an end-to-end LLM alpha pipeline on stock-forum text: six-dimensional sentiment scoring, weekly cross-sectional factors, single-factor IC tests and rolling ML synthesis. <a href="https://github.com/ivvvvvvvvvy111/xueqiu-llm-sentiment-factor">Open-source rebuild →</a></p>
+          </div>
+
+          <div class="tl-item right">
+            <div class="tl-head">
+              <img class="tl-logo" src="assets/img/logos/huatai.png" alt="Huatai Securities">
+              <span class="tl-date">Sep 2025 – Jan 2026</span>
+            </div>
+            <p class="tl-title">Quantitative Research Intern @ <a href="https://www.htsc.com.cn/">Huatai Securities</a></p>
+            <p class="tl-desc">Intraday mean-reversion strategy on CFFEX 30-year treasury bond futures — cost decomposition, frequency scanning and efficiency-ratio regime filters; backtested and taken to live trading.</p>
+          </div>
+
+          <div class="tl-item left">
+            <div class="tl-head">
+              <img class="tl-logo" src="assets/img/logos/eth.png" alt="ETH Zürich">
+              <span class="tl-date">Summer 2025</span>
+            </div>
+            <p class="tl-title">Summer Programme @ <a href="https://ethz.ch/">ETH Zürich</a></p>
+            <p class="tl-desc">Quantitative Risk Summer Camp — outstanding camper; worked with a UBS mentor on an AI asset-allocation project.</p>
+          </div>
+
+          <div class="tl-item right">
+            <div class="tl-head">
+              <img class="tl-logo" src="assets/img/logos/zhixing.svg" alt="Zhi Xing Lyuan Private Fund">
+              <span class="tl-date">Jun 2025 – Aug 2025</span>
+            </div>
+            <p class="tl-title">Quantitative Research Intern @ Zhi Xing Lyuan Private Fund</p>
+            <p class="tl-desc">Market-state-gated attention model for dynamic factor weighting on CSI 300 / CSI 1000 — later rebuilt as the open-source <a href="https://github.com/ivvvvvvvvvy111/market-gated-attention-factor-model">market-gated-attention-factor-model →</a></p>
+          </div>
+
+          <div class="tl-item left">
+            <div class="tl-head">
+              <img class="tl-logo" src="assets/img/logos/cicc.png" alt="CICC">
+              <span class="tl-date">Jan 2025 – Mar 2025</span>
+            </div>
+            <p class="tl-title">Investment Assistant Intern @ <a href="https://www.cicc.com/">CICC Wealth Management</a></p>
+            <p class="tl-desc">Excel portfolio-performance dashboard; humanoid-robot industry-chain research.</p>
+          </div>
+
+          <div class="tl-item right">
+            <div class="tl-head">
+              <img class="tl-logo" src="assets/img/logos/oxford.png" alt="University of Oxford">
+              <span class="tl-date">Summer 2024</span>
+            </div>
+            <p class="tl-title">Summer Programme @ <a href="https://www.ox.ac.uk/">University of Oxford</a></p>
+            <p class="tl-desc">Data Science + AI programme — A* participant (top 5%).</p>
+          </div>
+
+          <div class="tl-item left">
+            <div class="tl-head">
+              <img class="tl-logo" src="assets/img/logos/stanford.png" alt="Stanford University">
+              <span class="tl-date">Summer 2024</span>
+            </div>
+            <p class="tl-title">Teaching Assistant @ <a href="https://www.stanford.edu/">Stanford University</a></p>
+            <p class="tl-desc">AI + Robotics Summer Camp — outstanding teaching assistant.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Projects -->
+    <div class="section" id="projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="section-body">
+        <div class="project-grid">
+
+          <div class="project-card featured">
+            <div class="project-head">
+              <a class="project-title" href="https://github.com/ivvvvvvvvvy111/macro-policy-text-mining-with-ai">Macro Policy Text Mining with AI</a>
+              <a class="star-chip" href="https://github.com/ivvvvvvvvvy111/macro-policy-text-mining-with-ai" target="_blank" rel="noopener" data-repo="ivvvvvvvvvy111/macro-policy-text-mining-with-ai" title="GitHub repository" aria-label="Macro Policy Text Mining with AI on GitHub"><i class="fa-brands fa-github"></i><span class="star-count" hidden><i class="fa-solid fa-star"></i><span class="star-num"></span></span></a>
+            </div>
+            <p class="project-desc">An LLM pipeline that decomposes Chinese policy news into minimal policy measures and maps them to market-wide, style and sector exposures — <a class="demo-link" href="https://macro-policy-text-mining-with-ai.vercel.app" target="_blank" rel="noopener">live demo ↗</a></p>
+          </div>
+
+          <div class="project-card">
+            <div class="project-head">
+              <a class="project-title" href="https://github.com/ivvvvvvvvvy111/xueqiu-llm-sentiment-factor">Xueqiu LLM Sentiment Factor</a>
+              <a class="star-chip" href="https://github.com/ivvvvvvvvvy111/xueqiu-llm-sentiment-factor" target="_blank" rel="noopener" data-repo="ivvvvvvvvvy111/xueqiu-llm-sentiment-factor" title="GitHub repository" aria-label="Xueqiu LLM Sentiment Factor on GitHub"><i class="fa-brands fa-github"></i><span class="star-count" hidden><i class="fa-solid fa-star"></i><span class="star-num"></span></span></a>
+            </div>
+            <p class="project-desc">Six LLM-scored sentiment factors from Xueqiu stock comments — weekly panel, single-factor IC tests, rolling ML synthesis and a costed long-only backtest.</p>
+          </div>
+
+          <div class="project-card">
+            <div class="project-head">
+              <a class="project-title" href="https://github.com/ivvvvvvvvvy111/market-gated-attention-factor-model">Market-Gated Attention Factor Model</a>
+              <a class="star-chip" href="https://github.com/ivvvvvvvvvy111/market-gated-attention-factor-model" target="_blank" rel="noopener" data-repo="ivvvvvvvvvy111/market-gated-attention-factor-model" title="GitHub repository" aria-label="Market-Gated Attention Factor Model on GitHub"><i class="fa-brands fa-github"></i><span class="star-count" hidden><i class="fa-solid fa-star"></i><span class="star-num"></span></span></a>
+            </div>
+            <p class="project-desc">PyTorch prototype: market-state features gate a stock's factor attention over time (GRU backbone + linear / factor-attention / time-attention gates).</p>
+          </div>
+
+          <div class="project-card">
+            <div class="project-head">
+              <a class="project-title" href="https://github.com/ivvvvvvvvvy111/spendary-cwh">Spendary</a>
+              <a class="star-chip" href="https://github.com/ivvvvvvvvvy111/spendary-cwh" target="_blank" rel="noopener" data-repo="ivvvvvvvvvy111/spendary-cwh" title="GitHub repository" aria-label="Spendary on GitHub"><i class="fa-brands fa-github"></i><span class="star-count" hidden><i class="fa-solid fa-star"></i><span class="star-num"></span></span></a>
+            </div>
+            <p class="project-desc">A mobile-first spending diary — every expense becomes a dot: size = amount, color = category.</p>
+          </div>
+
+          <div class="project-card">
+            <div class="project-head">
+              <a class="project-title" href="https://github.com/ivvvvvvvvvy111/Econometrics---SUSTech---Financial-Mathematics">Econometrics Course Materials</a>
+              <a class="star-chip" href="https://github.com/ivvvvvvvvvy111/Econometrics---SUSTech---Financial-Mathematics" target="_blank" rel="noopener" data-repo="ivvvvvvvvvy111/Econometrics---SUSTech---Financial-Mathematics" title="GitHub repository" aria-label="Econometrics Course Materials on GitHub"><i class="fa-brands fa-github"></i><span class="star-count" hidden><i class="fa-solid fa-star"></i><span class="star-num"></span></span></a>
+            </div>
+            <p class="project-desc">Econometrics course materials: regression notebook and datasets.</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Honors -->
+    <div class="section" id="honors">
+      <h2 class="section-title">Honors &amp; Awards</h2>
+      <div class="section-body">
+        <div class="awards-grid">
+          <div class="award-item">
+            <span class="award-icon">🥇</span>
+            <div class="award-text"><strong>Gold Medal</strong>, WorldQuant Factor Mining Competition (2024–2025)</div>
+          </div>
+          <div class="award-item">
+            <span class="award-icon">📜</span>
+            <div class="award-text"><strong>CFA Level I</strong> passed</div>
+          </div>
+          <div class="award-item">
+            <span class="award-icon">🏅</span>
+            <div class="award-text"><strong>1st Prize Outstanding Student Award</strong>, SUSTech (2024–2025, 2025–2026)</div>
+          </div>
+          <div class="award-item">
+            <span class="award-icon">📈</span>
+            <div class="award-text"><strong>National Top 50</strong>, SSE Cup ETF Trading Competition (2025–2026)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      &copy; 2026 Weihao Chen ·
+      <a href="mailto:12310237@mail.sustech.edu.cn">Email</a> ·
+      <a href="https://github.com/ivvvvvvvvvy111">GitHub</a>
+      <br>
+      <span class="template-credit">Layout adapted from <a href="https://github.com/wzsyyh/luka-homepage-template">Luka Homepage Template</a> by Yuheng Yang · palette and timeline style after <a href="https://cen-jun.com/">Jun Cen</a></span>
+    </p>
+  </footer>
+
+  <script src="assets/js/scale.fix.js"></script>
+  <script src="assets/js/theme.js"></script>
+  <script>
+    (function() {
+      // Fade-in animations
+      const sections = document.querySelectorAll('.section');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1 });
+
+        sections.forEach(function(el) {
+          observer.observe(el);
+        });
+      } else {
+        sections.forEach(function(el) {
+          el.classList.add('visible');
+        });
+      }
+
+      // GitHub star counts; the chip stays a plain GitHub link if the lookup fails
+      document.querySelectorAll('.star-chip[data-repo]').forEach((chip) => {
+        const key = 'stars:' + chip.dataset.repo;
+
+        function show(value) {
+          chip.querySelector('.star-num').textContent = value;
+          chip.querySelector('.star-count').hidden = false;
+        }
+
+        let cached = null;
+        try { cached = sessionStorage.getItem(key); } catch (e) {}
+        if (cached) {
+          show(cached);
+          return;
+        }
+
+        fetch('https://img.shields.io/github/stars/' + chip.dataset.repo + '.json')
+          .then((res) => res.ok ? res.json() : Promise.reject())
+          .then((data) => {
+            if (!/^[\d.]+k?$/i.test(data.value)) return;
+            show(data.value);
+            try { sessionStorage.setItem(key, data.value); } catch (e) {}
+          })
+          .catch(() => {});
+      });
+    })();
+  </script>
+
+</body>
+
+</html>
