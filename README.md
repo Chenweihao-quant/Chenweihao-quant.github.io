@@ -1,6 +1,6 @@
-# ivvvvvvvvvy111.github.io
+# Chenweihao-quant.github.io
 
-Personal homepage: <https://ivvvvvvvvvy111.github.io>
+Personal homepage: <https://Chenweihao-quant.github.io>
 
 Pure static HTML/CSS/JS — no build step. Edit `index.html` to change content.
 
@@ -15,11 +15,11 @@ python3 -m http.server 8765
 ## Deploy (GitHub Pages)
 
 ```bash
-gh repo create ivvvvvvvvvy111/ivvvvvvvvvy111.github.io --public --source=. --remote=origin --push
+gh repo create Chenweihao-quant/Chenweihao-quant.github.io --public --source=. --remote=origin --push
 # then: repo → Settings → Pages → Source: Deploy from a branch → main / (root)
 ```
 
-The site is then live at <https://ivvvvvvvvvy111.github.io>.
+The site is then live at <https://Chenweihao-quant.github.io>.
 
 ## Files
 
